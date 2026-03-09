@@ -1,0 +1,16 @@
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\bin\Debug\net10.0-windows\ServiceCenter.exe
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\bin\Debug\net10.0-windows\ServiceCenter.deps.json
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\bin\Debug\net10.0-windows\ServiceCenter.runtimeconfig.json
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\bin\Debug\net10.0-windows\ServiceCenter.dll
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\bin\Debug\net10.0-windows\ServiceCenter.pdb
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.AssemblyInfoInputs.cache
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.AssemblyInfo.cs
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.csproj.CoreCompileInputs.cache
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.dll
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\refint\ServiceCenter.dll
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.pdb
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.genruntimeconfig.cache
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ref\ServiceCenter.dll
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.Forms.LoginForm.resources
+C:\Users\nikit\Desktop\NVA\Service 6\ServiceCenter\obj\Debug\net10.0-windows\ServiceCenter.csproj.GenerateResource.cache
